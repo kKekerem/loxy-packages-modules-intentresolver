@@ -27,6 +27,7 @@ java_defaults {
     ],
     resource_dirs: [
         "java/res",
+        "java/res-loxy", // Loxy: Android's Turkish words the way the phone speaks (tools/liste/sen.py)
     ],
     manifest: "AndroidManifest-lib.xml",
     min_sdk_version: "current",
